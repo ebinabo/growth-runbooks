@@ -1,15 +1,15 @@
 {
-  "name": "growth-plays",
+  "name": "growth-runbooks",
   "owner": { "name": "Edgar John" },
   "metadata": {
-    "description": "Claude skills for growth engineering plays",
+    "description": "Claude skills for growth engineering runbooks",
     "version": "1.0.0",
-    "repository": "https://github.com/ebinabo/growth-plays"
+    "repository": "https://github.com/ebinabo/growth-runbooks"
   },
   "plugins": [
     {
-      "name": "growth-plays",
-      "description": "One skill per growth play. Each names the step a person approves and what the skill never does.",
+      "name": "growth-runbooks",
+      "description": "One skill per growth runbook. Each names the step a person approves and what the skill never does.",
       "source": "./"
     }
   ]

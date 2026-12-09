@@ -1,6 +1,6 @@
-# Growth plays
+# Growth Runbooks
 
-Claude skills for growth engineering plays. Each skill does the work of one play: it asks for what it needs, runs the steps, names the step a person approves, and says what it never does.
+Claude skills for growth engineering runbooks. Each skill does the work of one runbook: it asks for what it needs, runs the steps, names the step a person approves, and says what it never does.
 
 Built by Edgar John. The skills follow the [Agent Skills specification](https://agentskills.io/specification), so they load in Claude Code and in any other agent that reads that format.
 
@@ -9,20 +9,20 @@ Built by Edgar John. The skills follow the [Agent Skills specification](https://
 Every skill:
 
 ```bash
-npx skills add ebinabo/growth-plays
+npx skills add ebinabo/growth-runbooks
 ```
 
 One skill:
 
 ```bash
-npx skills add ebinabo/growth-plays --skill experiment-engine
+npx skills add ebinabo/growth-runbooks --skill experiment-engine
 ```
 
 As a Claude Code plugin:
 
 ```
-/plugin marketplace add ebinabo/growth-plays
-/plugin install growth-plays@growth-plays
+/plugin marketplace add ebinabo/growth-runbooks
+/plugin install growth-runbooks@growth-runbooks
 ```
 
 Or copy a folder from `skills/` into `.claude/skills/` in your project by hand. Every skill is plain markdown, so you can read it before you install it.

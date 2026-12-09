@@ -4,7 +4,7 @@ Guidance for AI agents working in this repository.
 
 ## What this is
 
-Claude skills for the Growth plays catalog, one skill per play. The repo follows the [Agent Skills specification](https://agentskills.io/specification) and is also a Claude Code plugin marketplace (`.claude-plugin/`).
+Claude skills for the Growth Runbooks catalog, one skill per runbook. The repo follows the [Agent Skills specification](https://agentskills.io/specification) and is also a Claude Code plugin marketplace (`.claude-plugin/`).
 
 ```
 skills/<name>/SKILL.md      required; `name` in the front matter matches the folder
