@@ -1,0 +1,16 @@
+{
+  "name": "growth-plays",
+  "owner": { "name": "Edgar John" },
+  "metadata": {
+    "description": "Claude skills for growth engineering plays",
+    "version": "1.0.0",
+    "repository": "https://github.com/ebinabo/growth-plays"
+  },
+  "plugins": [
+    {
+      "name": "growth-plays",
+      "description": "One skill per growth play. Each names the step a person approves and what the skill never does.",
+      "source": "./"
+    }
+  ]
+}

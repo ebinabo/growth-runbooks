@@ -1,0 +1,8 @@
+{
+  "name": "growth-plays",
+  "description": "Claude skills for growth engineering plays: experiments, tracking, activation, monetization, and handing repeated marketing work to agents.",
+  "version": "1.0.0",
+  "author": { "name": "Edgar John" },
+  "repository": "https://github.com/ebinabo/growth-plays",
+  "license": "MIT"
+}
